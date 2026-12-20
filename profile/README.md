@@ -8,4 +8,6 @@ Open-source systems, developer tooling, and Rust engineering.
 
 <sub>If you find our open-source work useful, you can support ongoing development at <a href="https://ko-fi.com/madronis">ko-fi.com/madronis</a>.</sub>
 
+"It wasn't a matter of if, it was a matter of when" ZDY
+
 </div>
